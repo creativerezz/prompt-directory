@@ -1,4 +1,7 @@
-# **System Prompts and Models of AI Tools**  
+# **System Prompts and Models of AI Tools**
+
+🌐 **[Browse Online →](https://prompt-directory.vercel.app)**
+
 ---
 <p align="center">
   <sub>Special thanks to</sub>  
@@ -26,8 +29,16 @@
 
 <a href="https://trendshift.io/repositories/14084" target="_blank"><img src="https://trendshift.io/api/badge/repositories/14084" alt="x1xhlol%2Fsystem-prompts-and-models-of-ai-tools | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-📜 Over **30,000+ lines** of insights into their structure and functionality.  
+📜 Over **30,000+ lines** of insights into their structure and functionality.
 
+## ✨ Features
+
+- 🎯 **38 AI Tools** - Organized across 5 categories (AI Assistants, Code Editors, Platforms, Open Source, Specialized)
+- 📝 **97+ Prompts** - System prompts, agent instructions, and tool definitions
+- 🔍 **Searchable Interface** - Browse and search prompts with category filtering
+- 📱 **Responsive Design** - Works seamlessly on desktop and mobile
+- 📋 **Copy to Clipboard** - One-click copying of any prompt
+- 🎨 **Dark Theme** - Easy on the eyes for long reading sessions
 
 [![Build Status](https://app.cloudback.it/badge/x1xhlol/system-prompts-and-models-of-ai-tools)](https://cloudback.it)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/x1xhlol/system-prompts-and-models-of-ai-tools)
