@@ -2,7 +2,10 @@ import fs from 'fs';
 import path from 'path';
 import { Prompt, Tool } from './types';
 
-const PROMPTS_DIR = path.join(process.cwd(), '..', 'prompts');
+// Try public/prompts first (for Vercel), fallback to ../prompts (for local dev)
+const PROMPTS_DIR = fs.existsSync(path.join(process.cwd(), 'public', 'prompts'))
+  ? path.join(process.cwd(), 'public', 'prompts')
+  : path.join(process.cwd(), '..', 'prompts');
 
 const EXCLUDED_DIRS = ['.git', '.github', 'assets', 'node_modules', 'prompt-directory'];
 const EXCLUDED_FILES = ['metadata.json', 'README.md', '.DS_Store'];
