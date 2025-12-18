@@ -1,0 +1,9 @@
+{
+  "name": "Claude Code",
+  "category": "AI Assistants",
+  "description": "Anthropic's official CLI for Claude - an interactive tool that helps with software engineering tasks",
+  "version": "2.0",
+  "models": ["claude-sonnet-4-5"],
+  "website": "https://claude.ai/claude-code",
+  "tags": ["cli", "coding-assistant", "anthropic"]
+}

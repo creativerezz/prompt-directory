@@ -1,0 +1,7 @@
+{
+  "name": "v0",
+  "category": "AI Platforms",
+  "description": "Vercel's generative UI system for building web interfaces",
+  "website": "https://v0.dev",
+  "tags": ["web-development", "ui-generation", "vercel"]
+}
