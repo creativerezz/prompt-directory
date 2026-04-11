@@ -33,8 +33,8 @@
 
 ## ✨ Features
 
-- 🎯 **38 AI Tools** - Organized across 5 categories (AI Assistants, Code Editors, Platforms, Open Source, Specialized)
-- 📝 **97+ Prompts** - System prompts, agent instructions, and tool definitions
+- 🎯 **39 AI Tools** - Organized across 5 categories (AI Assistants, Code Editors, Platforms, Open Source, Specialized)
+- 📝 **104+ Prompts** - System prompts, agent instructions, and tool definitions
 - 🔍 **Searchable Interface** - Browse and search prompts with category filtering
 - 📱 **Responsive Design** - Works seamlessly on desktop and mobile
 - 📋 **Copy to Clipboard** - One-click copying of any prompt

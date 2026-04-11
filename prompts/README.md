@@ -47,13 +47,14 @@ prompts/
 - **Google Gemini** - Google's AI model for coding
 - **Google Antigravity** - Google's experimental AI tool
 
-### Open Source (6 tools)
+### Open Source (7 tools)
 - **Bolt** - Open source AI coding assistant
 - **Cline** - Open source AI CLI tool
 - **Codex CLI** - OpenAI Codex command-line interface
 - **Gemini CLI** - Google Gemini command-line interface
 - **Lumo** - Open source AI tool
 - **RooCode** - Open source coding assistant
+- **Toprank** - Open source Claude Code SEO and Google Ads workflow plugin
 
 ### Specialized Tools (6 tools)
 - **Warp** - Modern terminal with AI features
@@ -99,6 +100,6 @@ To add a new tool:
 
 ## Total Statistics
 
-- **38 Tools** organized across 5 categories
-- **97 Prompt files** including prompts, tools, and configurations
+- **39 Tools** organized across 5 categories
+- **104 Prompt files** including prompts, tools, and configurations
 - Standardized naming and organization for easy discovery
